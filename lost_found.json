@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "type": "Lost",
+        "name": "CAR KEY",
+        "category": "CAR KEY",
+        "location": "STAFF ROOM",
+        "date": "02-12-2026",
+        "description": "BLACK COLOUR HONDA CAR KEY",
+        "status": "Returned"
+    },
+    {
+        "id": 2,
+        "type": "Found",
+        "name": "RING",
+        "category": "GOLD",
+        "location": "CANTEEN",
+        "date": "03-12-2026",
+        "description": "HEAVY DESIGN ON RING",
+        "status": "Pending"
+    },
+    {
+        "id": 3,
+        "type": "Lost",
+        "name": "BAG",
+        "category": "LEATHER BAG",
+        "location": "FOOTBALL GROUND",
+        "date": "04-12-2026",
+        "description": "WHITE COLOUR LEATHER BAG",
+        "status": "Pending"
+    }
+]
