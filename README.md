@@ -18,4 +18,3 @@ A Python command-line application designed to help campus students and staff rep
    python CODE.PY
    ```
 3. All records are automatically saved in `lost_found.json`.
-4.
